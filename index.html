@@ -1,7 +1,7 @@
 <!doctype html><html lang="id"><head><meta charset="utf-8"><title>Sign DECA testnet</title><style>body{font-family:sans-serif;max-width:640px;margin:40px auto;padding:0 16px}button{font-size:18px;padding:14px 28px}#out{word-break:break-all;background:#f2f2f2;padding:12px;margin-top:16px}</style></head><body>
 <h2>Tanda tangan DECA testnet</h2>
 <p>1 test USDC di Base Sepolia (uang testnet gratis) ke wallet DECA, buat task +10 poin.</p>
-<button id="b">Sign pakai Rabby</button>
+<button id="b" onclick="document.getElementById('out').textContent='Klik diterima, proses...'">Sign pakai Rabby</button>
 <div id="out">Belum ditandatangani.</div>
 <script>
 const td={domain:{name:'USDC',version:'2',chainId:84532,verifyingContract:'0x036CbD53842c5426634e7929541eC2318f3dCF7e'},types:{TransferWithAuthorization:[{name:'from',type:'address'},{name:'to',type:'address'},{name:'value',type:'uint256'},{name:'validAfter',type:'uint256'},{name:'validBefore',type:'uint256'},{name:'nonce',type:'bytes32'}]},primaryType:'TransferWithAuthorization',message:{from:'0x1B74B46D39DDBFb7D643DCa37D0b4BfFDe4e28ec',to:'0x7FB30eD8D7a7B45EE7b98903d94D87D1B9C3DaD2',value:'1000000',validAfter:'1797850682',validBefore:'1797853082',nonce:'0x2f65f9ef9b7b08a6eb97a2df013ad60d4a853b9439b1ca036c40905524a14d72'}};
